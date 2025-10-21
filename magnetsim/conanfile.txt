@@ -1,0 +1,27 @@
+[requires]
+glfw/3.3.8
+glm/0.9.9.8
+gtest/1.13.0
+eigen/3.4.0
+fmt/10.2.1
+spdlog/1.12.0
+glad/0.1.36
+stb/cci.20230920
+pybind11/2.10.4
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+[options]
+glfw/*:shared=True
+eigen/*:MPL2_only=True
+
+[layout]
+cmake_layout
+
+[imports]
+bin, *.dll -> ./bin
+lib, *.dll -> ./bin
+lib, *.so -> ./lib
+lib, *.dylib -> ./lib 
