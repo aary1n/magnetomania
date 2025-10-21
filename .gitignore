@@ -1,0 +1,74 @@
+# === OS & Misc ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# === IDE/Editor ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+
+# === CMake (generated) ===
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/CTestTestfile.cmake
+**/_deps/
+**/compile_commands.json
+
+# === Visual Studio build outputs (C/C++) ===
+**/x64/
+**/Debug/
+**/Release/
+**/RelWithDebInfo/
+**/MinSizeRel/
+**/ipch/
+**/.vs/
+**/*.obj
+**/*.iobj
+**/*.ipdb
+**/*.pdb
+**/*.pch
+**/*.ilk
+**/*.exp
+**/*.idb
+**/*.tlog
+**/*.lastbuildstate
+**/*.recipe
+**/*.log
+**/*.cache
+**/*.rsp
+
+# === Binaries / libs (never commit) ===
+**/*.exe
+**/*.dll
+**/*.lib
+**/*.so
+**/*.dylib
+**/*.a
+
+# === Your local build dirs (keep source tree clean) ===
+/magnetsim/build-basic/
+/magnetsim/build-min/
+/magnetsim/build-viz/
+/magnetsim/x64/
+
+# === Conan build/run files (regenerate locally) ===
+conanbuild*
+conanrun*
+deactivate_conan*
+conandeps_legacy.cmake
+conan_toolchain.cmake
+conan*.bat
+conan*env-*.bat
